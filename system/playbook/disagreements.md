@@ -1,6 +1,6 @@
-## Where Experts Disagree
+# Where Experts Disagree
 
-### 1. Posting Frequency vs Content Quality
+## 1. Posting Frequency vs Content Quality
 
 - Justin Welsh emphasizes consistent posting and iteration through repetition  
   (source: Justin Welsh, https://youtu.be/0UxQbhaoMlQ, YouTube, 23 October 2025)
@@ -16,7 +16,7 @@ Welsh highlights that consistency builds systems and learning loops, while Amand
 
 ---
 
-### 2. Short-Form vs Long-Form Content
+## 2. Short-Form vs Long-Form Content
 
 - Justin Welsh uses short-form content for testing ideas and scaling distribution  
   (source: Justin Welsh, https://youtu.be/VtFcV2yaX3s, YouTube, 23 July 2022)
@@ -32,7 +32,7 @@ Short-form content increases speed and feedback loops, while long-form content b
 
 ---
 
-### 3. Niche Focus vs Broad Positioning
+## 3. Niche Focus vs Broad Positioning
 
 - Katelyn Bourgoin emphasizes positioning and demand design as the core driver of visibility  
   (source: Katelyn Bourgoin, https://www.linkedin.com/posts/katebour_you-can-be-world-class-and-still-invisible-activity-7469717724235972609-Y3bc, May 2026)
@@ -48,7 +48,7 @@ Strict niche focus builds authority, but broader problem-solving content increas
 
 ---
 
-### 4. Data-Driven vs Story-Driven Content
+## 4. Data-Driven vs Story-Driven Content
 
 - Dave Gerhardt uses data and market insights to build authority and credibility  
   (source: Dave Gerhardt, https://www.linkedin.com/posts/davegerhardt_we-polled-540-b2b-marketers-on-how-they-feel-activity-7470420490621464576-MWC_/, May 2026)
@@ -64,7 +64,7 @@ Stories create emotional connection and relatability, while data strengthens cre
 
 ---
 
-### 5. Traditional Marketing vs System-Based Growth
+## 5. Traditional Marketing vs System-Based Growth
 
 - Chris Walker argues that growth is driven by system-level optimization and capital allocation efficiency  
   (source: Chris Walker, https://youtu.be/XgpRKXoU8M4, YouTube, 14 January 2025)
