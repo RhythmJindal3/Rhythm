@@ -1,8 +1,8 @@
-## Section: “Who I Would NOT Recommend Following and Why”
+# Who I Would NOT Recommend Following and Why
 
 While all experts mentioned provide value, if I had to choose **one** whose approach may not be ideal for most beginners, it would be:
 
-### Not Recommended for Most Beginners: *Gary Vaynerchuk*
+## Not Recommended for Most Beginners: *Gary Vaynerchuk*
 
 **Reasoning:**
 
