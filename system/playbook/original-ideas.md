@@ -6,15 +6,97 @@ This section presents original ideas developed independently, without directly r
 
 ## Idea: Assumption Expiry Mapping
 
-**What it is:**  
-Instead of reviewing decisions at fixed time intervals (such as weekly or quarterly), this idea proposes mapping each decision’s underlying assumptions based on how quickly they are likely to become outdated. Each assumption is treated as having an “expiry point,” and decisions are only revisited when one or more of these assumptions approach or reach expiry, rather than following a fixed schedule.
+### What it is
+
+Instead of reviewing decisions at fixed time intervals (weekly, monthly, quarterly), this idea proposes mapping each decision based on the lifespan of its underlying assumptions.
+
+Each assumption is treated as having an **“expiry point.”**
+
+Decisions are only revisited when one or more assumptions approach expiry, rather than when a fixed amount of time has passed.
 
 ---
 
-**Why this is original:**  
-Most existing approaches rely on time-based reviews or general monitoring, assuming that all decisions require equal attention over time. In contrast, this idea introduces a structured way to map and track the lifespan of assumptions themselves. By focusing on when assumptions are likely to expire, rather than when time passes, it creates a condition-based review system that is not commonly emphasized in traditional decision-making frameworks.
+### Core Principle
+
+Not all decisions age at the same rate.
+
+Some assumptions change quickly.
+Others remain stable for long periods.
+
+Reviewing all decisions on a fixed schedule is inefficient.
+
+Instead:
+- Track assumptions
+- Estimate their lifespan
+- Trigger reviews based on change, not time
 
 ---
 
-**Why it could work:**  
-This approach improves efficiency by ensuring that attention is directed toward decisions with assumptions that are more likely to change soon. Stable decisions remain undisturbed, while those built on fragile or short-lived assumptions are reviewed at the right moment. It also reduces the risk of outdated decisions, as changes in underlying conditions naturally trigger reassessment. Overall, this leads to more timely, relevant, and accurate decision-making.
+### How it Works
+
+1. Identify key assumptions behind a decision  
+2. Assign an estimated “expiry timeframe” to each  
+3. Monitor for changes in those assumptions  
+4. Revisit the decision only when an assumption expires or weakens  
+
+---
+
+### Example
+
+Decision:
+“Post 3–5 times per week on LinkedIn”
+
+Underlying assumptions:
+- Audience engagement remains stable (medium-term)
+- Algorithm rewards consistency (short-term, can change)
+- Content quality can be maintained (short-term)
+
+Using Assumption Expiry Mapping:
+- Algorithm-related assumptions → reviewed frequently  
+- Content capacity → reviewed weekly  
+- Audience behavior → reviewed less frequently  
+
+Result:
+You adjust strategy only when needed, not on arbitrary timelines.
+
+---
+
+### Why this is Original
+
+Most systems rely on:
+- Fixed review cycles
+- General monitoring
+
+This approach introduces:
+- A structured way to track assumption lifespan
+- A condition-based review system
+
+It shifts decision-making from:
+time-based → assumption-based
+
+---
+
+### Why it Works
+
+- Reduces unnecessary reviews  
+- Focuses attention on high-risk decisions  
+- Prevents outdated thinking  
+- Improves timing of adjustments  
+
+---
+
+### Application in This System
+
+This idea can be applied to:
+
+- Content strategy (review formats when performance drops)
+- Hook strategies (update when engagement declines)
+- Posting frequency (adjust based on results, not time)
+
+---
+
+### Key Insight
+
+Better decisions don’t come from reviewing more often.
+
+They come from reviewing at the right time.

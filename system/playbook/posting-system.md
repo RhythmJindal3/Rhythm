@@ -1,95 +1,160 @@
 # Posting System
 
-This document defines how content is consistently created, scheduled, and improved.
+This document defines the system used to consistently create, publish, and improve content.
+
+The goal is to:
+- Maintain consistency
+- Maximize output from each idea
+- Continuously improve performance
+
+---
+
+## Core Principle
+
+Consistency compounds.
+
+A simple system executed consistently will outperform complex strategies executed inconsistently.
 
 ---
 
 ## Posting Frequency
 
 - LinkedIn: 3–5 posts per week
-- YouTube: 1–2 videos per week (optional but recommended)
+- YouTube: 1–2 videos per week (optional)
 
-Consistency is more important than volume.
+Focus on sustainability over volume.
+
+---
+
+## System Flow
+
+Content follows this loop:
+
+Research → Create → Repurpose → Publish → Engage → Analyze → Improve
 
 ---
 
 ## Weekly Workflow
 
-### Step 1: Research
-- Identify topics from:
-  - Personal experience
-  - Industry trends
-  - High-performing posts
-  - Audience problems
+### 1. Research
+
+**Goal:** Identify high-potential ideas
+
+**Sources:**
+- Personal experience
+- Audience pain points
+- High-performing posts
+- Industry trends
 
 ---
 
-### Step 2: Content Creation
-- Create 1 core idea (preferably a YouTube video or deep insight)
-- Break it into multiple LinkedIn posts
+### 2. Core Idea Creation
+
+**Goal:** Create one strong idea per cycle
+
+- Prefer depth over quantity
+- Can be:
+  - YouTube video
+  - Long-form insight
+  - Original framework
 
 ---
 
-### Step 3: Writing
+### 3. Repurposing
+
+**Goal:** Maximize output from one idea
+
+Convert 1 idea into multiple formats:
+
+- Story post
+- Educational post
+- List post
+- Contrarian post
+
+Target:
+1 idea = 4–10 posts
+
+---
+
+### 4. Writing
+
+**Goal:** Turn ideas into high-performing posts
+
 - Use defined content formats
-- Apply strong hooks
-- Keep posts clear and readable
+- Apply strong hook strategy
+- Keep writing simple and readable
+- Focus on one idea per post
 
 ---
 
-### Step 4: Publishing
+### 5. Publishing
+
+**Goal:** Maintain consistency
+
 - Post at consistent times
-- Avoid overthinking timing early on
-- Focus on consistency first
+- Do not over-optimize timing early
+- Prioritize frequency over perfection
 
 ---
 
-### Step 5: Engagement
-- Reply to comments
+### 6. Engagement
+
+**Goal:** Increase reach and build relationships
+
+- Reply to all comments
 - Start conversations
-- Engage with other creators
+- Engage with relevant creators
 
 ---
 
-### Step 6: Analysis
-- Review performance weekly
-- Identify:
-  - Best hooks
-  - Best formats
-  - Topics that worked
+### 7. Analysis
 
----
+**Goal:** Identify what works
 
-## Repurposing System
+Track:
+- Hooks
+- Formats
+- Topics
 
-1 idea → multiple posts:
-
-- Story post  
-- List post  
-- Educational post  
-- Contrarian post  
-
-Goal:
-Maximize output from every idea.
+Focus on patterns, not single posts.
 
 ---
 
 ## Improvement Loop
 
-- Post → Analyze → Improve → Repeat
+Post → Analyze → Improve → Repeat
 
-Over time:
+Over time, this leads to:
 - Better hooks
-- Better clarity
-- Better engagement
+- Stronger ideas
+- Higher engagement
 
 ---
 
-## Rules
+## System Rules
 
-- Never skip posting for perfection
-- Focus on learning, not virality
+- Consistency > perfection
 - Volume + feedback = growth
+- Simplicity wins
 - Systems > motivation
 
 ---
+
+## Common Mistakes to Avoid
+
+- Overthinking before posting
+- Posting without analyzing results
+- Creating new ideas instead of repurposing
+- Inconsistent posting
+
+---
+
+## Output Targets
+
+Weekly:
+- 3–5 LinkedIn posts
+- 1 core idea
+
+Monthly:
+- 12–20 posts
+- 4–6 core ideas

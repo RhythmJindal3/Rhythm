@@ -1,123 +1,152 @@
 # Content Formats
 
-This document defines the specific content formats used to create high-performing LinkedIn posts.
+This document defines the core content formats used in the system.
+
+Each format serves a specific purpose in:
+- Growth
+- Engagement
+- Authority
+- Conversion
+
+---
+
+## Format Selection Logic
+
+Choose format based on goal:
+
+- Build connection → Story-Based
+- Drive engagement → Contrarian / Conversation
+- Teach → Educational / List
+- Build authority → Authority Posts
+- Scale output → Repurposed Content
 
 ---
 
 ## 1. Story-Based Posts
 
-Purpose: Build emotional connection and relatability.
+**Purpose:** Build emotional connection and relatability
 
-Structure:
-- Hook (curiosity or emotional trigger)
-- Personal story or experience
-- Lesson learned
+**Use when:**
+- Sharing personal experience
+- Teaching through narrative
+- Building trust
+
+**Structure:**
+- Hook (emotion or curiosity)
+- Story
+- Lesson
 - Clear takeaway
-
-Example topics:
-- Failures
-- Career lessons
-- Personal growth
 
 ---
 
 ## 2. Contrarian Posts
 
-Purpose: Capture attention and drive engagement.
+**Purpose:** Capture attention and spark discussion
 
-Structure:
-- Bold or unpopular opinion
-- Explanation or reasoning
-- Supporting example
+**Use when:**
+- Challenging common advice
+- Taking a strong stance
+- Breaking patterns
+
+**Structure:**
+- Bold opinion
+- Reasoning
+- Example
 - Strong conclusion
-
-Example:
-“Posting every day is bad advice”
 
 ---
 
 ## 3. Educational / Value Posts
 
-Purpose: Teach something useful and actionable.
+**Purpose:** Deliver actionable insights
 
-Structure:
+**Use when:**
+- Teaching a process
+- Explaining a concept
+- Providing frameworks
+
+**Structure:**
 - Hook (problem or promise)
 - Step-by-step solution
-- Clear formatting (bullets or numbers)
+- Clear formatting
 - Actionable takeaway
-
-Example:
-“How to write viral LinkedIn posts in 5 steps”
 
 ---
 
 ## 4. List Posts
 
-Purpose: Deliver quick, digestible value.
+**Purpose:** Deliver fast, digestible value
 
-Structure:
+**Use when:**
+- Simplifying ideas
+- Increasing readability
+- Improving saves
+
+**Structure:**
 - Hook
-- Numbered list (3–7 points)
+- Numbered points (3–7)
 - Short explanations
 - Summary or CTA
-
-Example:
-“5 mistakes killing your LinkedIn growth”
 
 ---
 
 ## 5. Authority Posts
 
-Purpose: Build credibility and trust.
+**Purpose:** Build credibility and trust
 
-Structure:
-- Hook (results or experience)
-- Data, insights, or proof
+**Use when:**
+- Sharing results
+- Presenting analysis
+- Demonstrating expertise
+
+**Structure:**
+- Hook (results or claim)
+- Supporting insights or data
 - Lessons or framework
 - Takeaway
-
-Example:
-“I analyzed 100 viral posts. Here’s what works.”
 
 ---
 
 ## 6. Conversation Posts
 
-Purpose: Increase comments and engagement.
+**Purpose:** Drive comments and interaction
 
-Structure:
-- Relatable statement or question
-- Simple context
-- Direct question to audience
+**Use when:**
+- Testing ideas
+- Engaging audience
+- Increasing reach via comments
 
-Example:
-“What’s your biggest struggle with content creation?”
+**Structure:**
+- Relatable statement
+- Context
+- Direct question
 
 ---
 
 ## 7. Repurposed Content
 
-Purpose: Maximize output from one idea.
+**Purpose:** Maximize output from a single idea
 
-Process:
-- Take one YouTube video or idea
-- Break into multiple posts:
-  - Story
-  - List
-  - Educational
-  - Contrarian
+**Use when:**
+- Scaling content production
+- Leveraging existing content
 
-Goal:
-1 idea = 5–10 pieces of content
+**Process:**
+1 idea → multiple formats:
+- Story
+- List
+- Educational
+- Contrarian
+
+**Goal:**
+1 idea = 5–10 posts
 
 ---
 
 ## Format Guidelines
 
-- Keep sentences short
-- Use line breaks for readability
-- Avoid large text blocks
-- Focus on one idea per post
-- Always include a strong hook
-
----
+- One post = one core idea
+- Short sentences
+- Strong hooks
+- High readability (line breaks)
+- No unnecessary complexity
