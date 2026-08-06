@@ -230,13 +230,13 @@ This system solves that by:
 
 
 
-## Playbook Summary
+## Playbook Summary (SOP)
 
-A simplified version of the system is available here:
+The core output of this project is a structured Playbook / SOP located at:
 
 - /system/playbook.md[p](http://playbook.md)
 
-It includes:
+This playbook translates research into clear, actionable rules for:
 
 - content formats
 - hook frameworks
@@ -244,13 +244,70 @@ It includes:
 - decision systems
 - strengths and limitations
 
-This acts as a **practical interface** for applying the system without needing to navigate the full research layer.
+Each recommendation is derived from expert insights and supported by source references within the playbook files.
 
 ---
 
+# **What Makes This Playbook Different**
 
+Unlike typical “tips-based” guides, this system:
 
-## Core Principle
+- compares conflicting expert opinions and makes clear decisions
+- rejects ineffective or misaligned strategies with reasoning
+- introduces original frameworks beyond the source material
+- evaluates its own limitations and assumptions
+
+This ensures the system is not just a summary of ideas, but a **filtered and opinionated execution framework**.
+
+---
+
+# **Key Sections Inside the Playbook**
+
+The playbook includes:
+
+### 1. Content Strategy and Execution
+
+Structured rules for:
+
+- formats
+- hooks
+- posting frequency
+- content workflows
+
+### 2. Where Experts Disagree
+
+Breakdown of conflicting recommendations across experts, including:
+
+- what each expert suggests
+- the final decision taken
+- reasoning behind that decision
+
+### 3. What Was Rejected
+
+Ideas that were intentionally not included, with clear reasoning explaining why they were excluded.
+
+### 4. Original Ideas
+
+New frameworks developed independently, including:
+
+- **Assumption Expiry Mapping**  
+A system for revisiting decisions based on changing assumptions rather than fixed timelines.
+
+### 5. Weaknesses of the Playbook
+
+Explicit acknowledgment of:
+
+- untested assumptions
+- context limitations
+- missing quantitative validation
+
+### 6. Not Recommended Approaches
+
+Evaluation of expert strategies that may not be suitable for most users, with justification.
+
+---
+
+# Core Principle
 
 The core belief behind this system:
 
@@ -279,15 +336,13 @@ Beyond compiling expert insights, this project introduces:
 
 ### **Assumption Expiry Mapping**
 
-A framework designed to:
+A decision-making framework that:
 
-- revisit decisions when underlying assumptions change
-- prevent reliance on outdated strategies
-- improve long-term decision quality
+- tracks underlying assumptions behind strategies
+- revisits decisions when those assumptions change
+- prevents reliance on outdated approaches
 
-This ensures the system remains **adaptive**, rather than static.
-
-The focus is not just performance, but **sustained relevance over time**.
+This shifts the system from static execution to **adaptive intelligence**.
 
 ---
 
@@ -297,7 +352,8 @@ The focus is not just performance, but **sustained relevance over time**.
 
 - Output quality depends on the quality of input ideas
 - The system improves probability, not certainty of virality
-- Consistency in usage is required for results
+- Some frameworks are not fully validated in real-world conditions
+- Effectiveness may vary across industries and experience levels
 
 ---
 
@@ -316,7 +372,7 @@ The focus is not just performance, but **sustained relevance over time**.
 ## Who This Is For
 
 - beginners building a personal brand
-- creators seeking structured growth
+- creators seeking structured growth instead of guesswork
 - individuals who prefer systems over isolated tactics
 
 ---
