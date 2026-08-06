@@ -234,9 +234,10 @@ This system solves that by:
 
 The core output of this project is a structured Playbook / SOP located at:
 
-- /system/playbook.md[p](http://playbook.md)
+- /system/playbook.md
 
-This playbook translates research into clear, actionable rules for:
+This playbook translates research into clear, actionable rules for:  
+
 
 - content formats
 - hook frameworks
